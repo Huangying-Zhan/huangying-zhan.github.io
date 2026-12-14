@@ -1,5 +1,14 @@
 (function () {
   document.documentElement.classList.add("professional-enhanced");
+  // Use native anchors so scroll-padding clears the fixed header.
+  if (window.jQuery) {
+    window.jQuery(function ($) {
+      var nav = $("#site-nav");
+      nav.find('a[href^="/#"]').off("click.smoothscroll").on("click", function () {
+        nav.children("button.close").trigger("click");
+      });
+    });
+  }
   function loadScholarStats() {
     fetch("/scholar-stats.json", {cache: "no-cache"})
     .then(function (response) { if (response.ok) return response.json(); })
