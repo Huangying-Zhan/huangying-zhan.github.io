@@ -211,6 +211,10 @@ redirect_from:
   <p><strong>News</strong></p>
   <div class="news-scroll">
 <div class="news-list">
+<div class="news-item" id="iclr-news"><span class="news-date">[2026.12]</span><div>Three papers accepted to ICLR 2027:
+<ul class="news-papers"><li>StereoGaussians: Feed-Forward 3D Gaussian Splatting from Stereo Images. <a href="https://arxiv.org/abs/2609.38592">arXiv</a></li>
+<li>ActiveLang: Active Open-Vocabulary 3D Mapping with Semantic-Uncertainty-Guided Exploration. <a href="https://arxiv.org/abs/2610.09518">arXiv</a></li>
+<li>Better Positions or Different Values? Rethinking Confidence Ranking in Guided Masked Image Generation. <a href="https://openreview.net/pdf?id=7sGDiOzoVT">PDF</a></li></ul></div></div>
 <div class="news-item"><span class="news-date">[2026.12]</span><span>One preprint online: Spotlight-WAM: Interaction Grounding for Few-Shot Robot Manipulation. <a href="https://gtk-lab-sw.github.io/SpotlightWAM/">Project</a> · <a href="https://arxiv.org/abs/2612.22905">arXiv</a></span></div>
 <div class="news-item"><span class="news-date">[2026.10]</span><span>One paper accepted to WACV 2027: RLGS: Reinforcement Learning-Based Adaptive Hyperparameter Tuning for Gaussian Splatting. <a href="https://gtk-lab-sw.github.io/RLGS/">Project</a> · <a href="https://arxiv.org/abs/2508.04078">arXiv</a> · <a href="https://github.com/GTK-LAB-SW/RLGS">Code</a></span></div>
 <div class="news-item"><span class="news-date">[2026.10]</span><div>Two preprints online:
@@ -287,6 +291,33 @@ redirect_from:
 
 <div class="featured-projects" data-project-grid="">
   <article data-tags="reconstruction rendering" data-kind="paper">
+<div class="project-thumb"><button class="project-preview-button" type="button" data-preview-src="/images/project-previews/newsfig-StereoGaussians.png" aria-label="Open StereoGaussians figure"><img src="/images/project-previews/newsfig-StereoGaussians.png" alt="StereoGaussians framework overview" /></button></div>
+<div class="project-body">
+      <h3>StereoGaussians: Feed-Forward 3D Gaussian Splatting from Stereo Images</h3>
+      <p class="project-authors">B. Tian*, <strong>H. Zhan*</strong>, Z. Li, S.-F. Chng, H. Yang, Z. Wang, Y. Xu</p>
+      <p class="project-venue">International Conference on Learning Representations (ICLR), 2027</p>
+      <p class="project-links"><span class="tldr-chip" tabindex="0" data-tldr="Predicts a 3D Gaussian scene from a single stereo pair in one forward pass to render nearby viewpoints.">TLDR</span><a href="https://arxiv.org/abs/2609.38592">arXiv</a><button class="bibtex-chip" type="button" data-bibtex-key="tian2027stereogaussians">BibTeX</button></p>
+    </div>
+</article>
+  <article data-tags="embodied understanding" data-kind="paper">
+<div class="project-thumb"><button class="project-preview-button" type="button" data-preview-src="/images/project-previews/newsfig-ActiveLang.jpg" aria-label="Open ActiveLang figure"><img src="/images/project-previews/newsfig-ActiveLang.jpg" alt="ActiveLang framework overview" /></button></div>
+<div class="project-body">
+      <h3>ActiveLang: Active Open-Vocabulary 3D Mapping with Semantic-Uncertainty-Guided Exploration</h3>
+      <p class="project-authors">L. Chen, H. Yin, <strong>H. Zhan</strong>, Y. Xu, R. A. Yeh, P. Mordohai</p>
+      <p class="project-venue">International Conference on Learning Representations (ICLR), 2027</p>
+      <p class="project-links"><span class="tldr-chip" tabindex="0" data-tldr="Builds an open-vocabulary 3D map and uses semantic uncertainty to decide where to explore next.">TLDR</span><a href="https://arxiv.org/abs/2610.09518">arXiv</a><button class="bibtex-chip" type="button" data-bibtex-key="chen2027activelang">BibTeX</button></p>
+    </div>
+</article>
+  <article data-tags="rendering" data-kind="paper">
+<div class="project-thumb"><button class="project-preview-button" type="button" data-preview-src="/figure1.jpg" aria-label="Enlarge Figure 1"><img src="/figure1.jpg" alt="Figure 1. How the benefit of confidence ranking changes with sampling temperature" /></button></div>
+<div class="project-body">
+      <h3>Better Positions or Different Values? Rethinking Confidence Ranking in Guided Masked Image Generation</h3>
+      <p class="project-authors">X. He, F.-L. Liu, L. Gao, Y.-K. Lai, <strong>H. Zhan</strong>, S.-F. Chng, Y. Xu, G. Lin</p>
+      <p class="project-venue">International Conference on Learning Representations (ICLR), 2027</p>
+      <p class="project-links"><span class="tldr-chip" tabindex="0" data-tldr="Shows how sampling temperature changes the apparent benefit of confidence ranking in masked text-to-image generation.">TLDR</span><a href="https://openreview.net/pdf?id=7sGDiOzoVT">PDF</a><button class="bibtex-chip" type="button" data-bibtex-key="he2027better">BibTeX</button></p>
+    </div>
+</article>
+  <article data-tags="reconstruction rendering" data-kind="paper">
 <div class="project-thumb"><img src="/images/project-previews/2025_RLGS.jpg" alt="Preview image for RLGS: Reinforcement Learning-Based Adaptive Hyperparameter Tuning for Gaussian Splatting" /></div>
 <div class="project-body">
       <h3>RLGS: Reinforcement Learning-Based Adaptive Hyperparameter Tuning for Gaussian Splatting</h3>
@@ -304,15 +335,7 @@ redirect_from:
       <p class="project-links"><span class="tldr-chip" tabindex="0" data-tldr="Grounds robot actions in interaction targets to improve few-shot manipulation with world-action models, using as little as one demonstration per task.">TLDR</span><a href="https://gtk-lab-sw.github.io/SpotlightWAM/">Project</a><a href="https://arxiv.org/abs/2612.22905">arXiv</a><button class="bibtex-chip" type="button" data-bibtex-key="chng2026spotlightwam">BibTeX</button></p>
     </div>
 </article>
-  <article data-tags="embodied understanding" data-kind="paper">
-<div class="project-thumb"><button class="project-preview-button" type="button" data-preview-src="/images/project-previews/newsfig-ActiveLang.jpg" aria-label="Open ActiveLang figure"><img src="/images/project-previews/newsfig-ActiveLang.jpg" alt="ActiveLang framework overview" /></button></div>
-<div class="project-body">
-      <h3>ActiveLang: Active Open-Vocabulary 3D Mapping with Semantic-Uncertainty-Guided Exploration</h3>
-      <p class="project-authors">L. Chen, H. Yin, <strong>H. Zhan</strong>, Y. Xu, R. A. Yeh, P. Mordohai</p>
-      <p class="project-venue">preprint, 2026</p>
-      <p class="project-links"><span class="tldr-chip" tabindex="0" data-tldr="Builds an open-vocabulary 3D map and uses semantic uncertainty to decide where to explore next.">TLDR</span><a href="https://arxiv.org/abs/2610.09518">arXiv</a><button class="bibtex-chip" type="button" data-bibtex-key="chen2026activelang">BibTeX</button></p>
-    </div>
-</article>
+  
   <article data-tags="understanding" data-kind="paper">
 <div class="project-thumb"><button class="project-preview-button" type="button" data-preview-src="/images/project-previews/newsfig-SpaTime.png" aria-label="Open SpaTime figure"><img src="/images/project-previews/newsfig-SpaTime.png" alt="SpaTime teaser" /></button></div>
 <div class="project-body">
@@ -322,15 +345,7 @@ redirect_from:
       <p class="project-links"><span class="tldr-chip" tabindex="0" data-tldr="Combines visual and 3D geometry features to answer spatial questions as video frames arrive.">TLDR</span><a href="https://arxiv.org/abs/2610.08713">arXiv</a><button class="bibtex-chip" type="button" data-bibtex-key="yin2026spatime">BibTeX</button></p>
     </div>
 </article>
-  <article data-tags="reconstruction rendering" data-kind="paper">
-<div class="project-thumb"><button class="project-preview-button" type="button" data-preview-src="/images/project-previews/newsfig-StereoGaussians.png" aria-label="Open StereoGaussians figure"><img src="/images/project-previews/newsfig-StereoGaussians.png" alt="StereoGaussians framework overview" /></button></div>
-<div class="project-body">
-      <h3>StereoGaussians: Feed-Forward 3D Gaussian Splatting from Stereo Images</h3>
-      <p class="project-authors">B. Tian*, <strong>H. Zhan*</strong>, Z. Li, S.-F. Chng, H. Yang, Z. Wang, Y. Xu</p>
-      <p class="project-venue">preprint, 2026</p>
-      <p class="project-links"><span class="tldr-chip" tabindex="0" data-tldr="Predicts a 3D Gaussian scene from a single stereo pair in one forward pass to render nearby viewpoints.">TLDR</span><a href="https://arxiv.org/abs/2609.38592">arXiv</a><button class="bibtex-chip" type="button" data-bibtex-key="tian2026stereogaussians">BibTeX</button></p>
-    </div>
-</article>
+  
   <article data-tags="reconstruction rendering" data-kind="paper">
 <div class="project-thumb"><button class="project-preview-button" type="button" data-preview-src="/images/project-previews/newsfig-4DGS-Fixer.png" aria-label="Open 4DGS-Fixer figure"><img src="/images/project-previews/newsfig-4DGS-Fixer.png" alt="4DGS-Fixer framework overview" /></button></div>
 <div class="project-body">
@@ -558,6 +573,9 @@ redirect_from:
       "li2026fast3dis": "@misc{li2026fast3dis,\n  title={FAST3DIS: Feed-forward Anchored Scene Transformer for 3D Instance Segmentation},\n  author={Li, Changyang and Huang, Xueqing and Chng, Shin-Fang and Zhan, Huangying and Yan, Qingan and Xu, Yi},\n  year={2026},\n  eprint={2603.25993},\n  archivePrefix={arXiv},\n  primaryClass={cs.CV},\n  url={https://arxiv.org/abs/2603.25993}\n}",
       "chen2026understanding": "@inproceedings{chen2026understanding,\n  title={Understanding while Exploring: Semantics-driven Active Mapping},\n  author={Liyan Chen and Huangying Zhan and Hairong Yin and Yi Xu and Philippos Mordohai},\n  booktitle={The Thirty-ninth Annual Conference on Neural Information Processing Systems},\n  year={2026},\n  url={https://openreview.net/forum?id=RkHUDvy9QR}\n}",
       "chng2026spotlightwam": "@misc{chng2026spotlightwam,\n  title={Spotlight-WAM: Interaction Grounding for Few-Shot Robot Manipulation},\n  author={Chng, Shin-Fang and Yang, Hanwen and Wang, Zirui and Zhan, Huangying and Xu, Yi},\n  year={2026},\n  eprint={2612.22905},\n  archivePrefix={arXiv},\n  primaryClass={cs.RO},\n  url={https://arxiv.org/abs/2612.22905}\n}",
+      "tian2027stereogaussians": "@inproceedings{tian2027stereogaussians,\n  title={StereoGaussians: Feed-Forward 3D Gaussian Splatting from Stereo Images},\n  author={Boyuan Tian and Huangying Zhan and Zhan Li and Shin-Fang Chng and Hanwen Yang and Zirui Wang and Yi Xu},\n  booktitle={International Conference on Learning Representations},\n  year={2027},\n  url={https://arxiv.org/abs/2609.38592}\n}",
+      "chen2027activelang": "@inproceedings{chen2027activelang,\n  title={ActiveLang: Active Open-Vocabulary 3D Mapping with Semantic-Uncertainty-Guided Exploration},\n  author={Liyan Chen and Hairong Yin and Huangying Zhan and Yi Xu and Raymond A. Yeh and Philippos Mordohai},\n  booktitle={International Conference on Learning Representations},\n  year={2027},\n  url={https://arxiv.org/abs/2610.09518}\n}",
+      "he2027better": "@inproceedings{he2027better,\n  title={Better Positions or Different Values? Rethinking Confidence Ranking in Guided Masked Image Generation},\n  author={Xiaosheng He and Feng-Lin Liu and Lin Gao and Yu-Kun Lai and Huangying Zhan and Shin-Fang Chng and Yi Xu and Guosheng Lin},\n  booktitle={International Conference on Learning Representations},\n  year={2027},\n  url={https://openreview.net/pdf?id=7sGDiOzoVT}\n}",
       "chen2026activelang": "@misc{chen2026activelang,\n  title={ActiveLang: Active Open-Vocabulary 3D Mapping with Semantic-Uncertainty-Guided Exploration},\n  author={Liyan Chen and Hairong Yin and Huangying Zhan and Yi Xu and Raymond A. Yeh and Philippos Mordohai},\n  year={2026},\n  archivePrefix={arXiv},\n  eprint={2610.09518}\n}",
       "yin2026spatime": "@misc{yin2026spatime,\n  title={SpaTime: Streaming Vision-Language Models for Spatio-temporal Reasoning},\n  author={Hairong Yin and Huangying Zhan and Shin-Fang Chng and Yi Xu and Raymond A. Yeh},\n  year={2026},\n  archivePrefix={arXiv},\n  eprint={2610.08713}\n}",
       "tian2026stereogaussians": "@misc{tian2026stereogaussians,\n  title={StereoGaussians: Feed-Forward 3D Gaussian Splatting from Stereo Images},\n  author={Boyuan Tian and Huangying Zhan and Zhan Li and Shin-Fang Chng and Hanwen Yang and Zirui Wang and Yi Xu},\n  year={2026},\n  archivePrefix={arXiv},\n  eprint={2609.38592}\n}",
