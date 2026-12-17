@@ -97,7 +97,7 @@ redirect_from:
 
 <!-- For all browsers -->
 <link rel="stylesheet" href="/assets/css/professional-main.css?v=four-themes">
-<link rel="stylesheet" href="/professional-overrides.css?v=news-collapse">
+<link rel="stylesheet" href="/professional-overrides.css?v=three-themes">
 
 <meta http-equiv="cleartype" content="on">
 
@@ -271,26 +271,13 @@ redirect_from:
 </div>
 
 <div class="theme-grid theme-grid--compact" data-theme-grid="">
-  <article data-theme="rendering" tabindex="0" role="button" aria-pressed="false">
-<h3>Spatial Media &amp; XR</h3>
-<p>Creating and editing spatial photos and videos so viewers can see a scene in stereo or explore it from new viewpoints in XR.</p>
-</article>
-  <article data-theme="reconstruction" tabindex="0" role="button" aria-pressed="false">
-<h3>3D Geometry</h3>
-<p>Estimating depth and camera motion from images and video, and reconstructing the 3D shape of objects and scenes.</p>
-</article>
-  <article data-theme="understanding" tabindex="0" role="button" aria-pressed="false">
-<h3>Scene Understanding</h3>
-<p>Identifying objects and their spatial relationships in 3D scenes, and retrieving them through natural-language queries.</p>
-</article>
-  <article data-theme="embodied" tabindex="0" role="button" aria-pressed="false">
-<h3>Embodied AI</h3>
-<p>Choosing where to look or move during exploration, and learning robot policies from demonstrations for evaluation on real hardware.</p>
-</article>
+  <article data-theme="vision" tabindex="0" role="button" aria-pressed="false"><h3>3D Vision</h3><p>Understanding the geometry, structure, and semantics of the physical world from visual observations, spanning 3D reconstruction, spatial reasoning, and neural rendering.</p></article>
+<article data-theme="generative" tabindex="0" role="button" aria-pressed="false"><h3>Generative AI</h3><p>Developing generative models for visual content creation, editing, and enhancement across images, videos, and 3D environments.</p></article>
+<article data-theme="embodied" tabindex="0" role="button" aria-pressed="false"><h3>Embodied AI</h3><p>Enabling intelligent agents to perceive, reason, and interact with the physical world through multimodal learning, decision-making, and action generation.</p></article>
 </div>
 
 <div class="featured-projects" data-project-grid="">
-  <article data-tags="reconstruction rendering" data-kind="paper">
+  <article data-tags="vision" data-kind="paper">
 <div class="project-thumb"><button class="project-preview-button" type="button" data-preview-src="/images/project-previews/newsfig-StereoGaussians.png" aria-label="Open StereoGaussians figure"><img src="/images/project-previews/newsfig-StereoGaussians.png" alt="StereoGaussians framework overview" /></button></div>
 <div class="project-body">
       <h3>StereoGaussians: Feed-Forward 3D Gaussian Splatting from Stereo Images</h3>
@@ -299,7 +286,7 @@ redirect_from:
       <p class="project-links"><span class="tldr-chip" tabindex="0" data-tldr="Predicts a 3D Gaussian scene from a single stereo pair in one forward pass to render nearby viewpoints.">TLDR</span><a href="https://arxiv.org/abs/2609.38592">arXiv</a><button class="bibtex-chip" type="button" data-bibtex-key="tian2027stereogaussians">BibTeX</button></p>
     </div>
 </article>
-  <article data-tags="embodied understanding" data-kind="paper">
+  <article data-tags="vision embodied" data-kind="paper">
 <div class="project-thumb"><button class="project-preview-button" type="button" data-preview-src="/images/project-previews/newsfig-ActiveLang.jpg" aria-label="Open ActiveLang figure"><img src="/images/project-previews/newsfig-ActiveLang.jpg" alt="ActiveLang framework overview" /></button></div>
 <div class="project-body">
       <h3>ActiveLang: Active Open-Vocabulary 3D Mapping with Semantic-Uncertainty-Guided Exploration</h3>
@@ -308,7 +295,7 @@ redirect_from:
       <p class="project-links"><span class="tldr-chip" tabindex="0" data-tldr="Builds an open-vocabulary 3D map and uses semantic uncertainty to decide where to explore next.">TLDR</span><a href="https://arxiv.org/abs/2610.09518">arXiv</a><button class="bibtex-chip" type="button" data-bibtex-key="chen2027activelang">BibTeX</button></p>
     </div>
 </article>
-  <article data-tags="" data-kind="paper">
+  <article data-tags="generative" data-kind="paper">
 <div class="project-thumb"><button class="project-preview-button" type="button" data-preview-src="/figure1.jpg" aria-label="Enlarge Figure 1"><img src="/figure1.jpg" alt="Figure 1. How the benefit of confidence ranking changes with sampling temperature" /></button></div>
 <div class="project-body">
       <h3>Better Positions or Different Values? Rethinking Confidence Ranking in Guided Masked Image Generation</h3>
@@ -317,7 +304,7 @@ redirect_from:
       <p class="project-links"><span class="tldr-chip" tabindex="0" data-tldr="Shows how sampling temperature changes the apparent benefit of confidence ranking in masked text-to-image generation.">TLDR</span><a href="https://openreview.net/pdf?id=7sGDiOzoVT">PDF</a><button class="bibtex-chip" type="button" data-bibtex-key="he2027better">BibTeX</button></p>
     </div>
 </article>
-  <article data-tags="reconstruction rendering" data-kind="paper">
+  <article data-tags="vision" data-kind="paper">
 <div class="project-thumb"><img src="/images/project-previews/2025_RLGS.jpg" alt="Preview image for RLGS: Reinforcement Learning-Based Adaptive Hyperparameter Tuning for Gaussian Splatting" /></div>
 <div class="project-body">
       <h3>RLGS: Reinforcement Learning-Based Adaptive Hyperparameter Tuning for Gaussian Splatting</h3>
@@ -326,7 +313,7 @@ redirect_from:
       <p class="project-links"><span class="tldr-chip" tabindex="0" data-tldr="Uses reinforcement learning to adjust Gaussian splatting hyperparameters as a scene is reconstructed.">TLDR</span><a href="https://gtk-lab-sw.github.io/RLGS/">Project</a><a href="https://arxiv.org/pdf/2508.04078">arXiv</a><a href="https://github.com/GTK-LAB-SW/RLGS">Code</a><button class="bibtex-chip" type="button" data-bibtex-key="li2027rlgs">BibTeX</button></p>
     </div>
 </article>
-  <article data-tags="embodied understanding" data-kind="paper">
+  <article data-tags="embodied" data-kind="paper">
 <div class="project-thumb"><button class="project-preview-button" type="button" data-preview-src="/images/project-previews/newsfig-Spotlight-WAM.jpg" aria-label="Open Spotlight-WAM figure"><img src="/images/project-previews/newsfig-Spotlight-WAM.jpg" alt="Spotlight-WAM framework overview" /></button></div>
 <div class="project-body">
       <h3>Spotlight-WAM: Interaction Grounding for Few-Shot Robot Manipulation</h3>
@@ -336,7 +323,7 @@ redirect_from:
     </div>
 </article>
   
-  <article data-tags="understanding" data-kind="paper">
+  <article data-tags="vision" data-kind="paper">
 <div class="project-thumb"><button class="project-preview-button" type="button" data-preview-src="/images/project-previews/newsfig-SpaTime.png" aria-label="Open SpaTime figure"><img src="/images/project-previews/newsfig-SpaTime.png" alt="SpaTime teaser" /></button></div>
 <div class="project-body">
       <h3>SpaTime: Streaming Vision-Language Models for Spatio-temporal Reasoning</h3>
@@ -346,7 +333,7 @@ redirect_from:
     </div>
 </article>
   
-  <article data-tags="reconstruction rendering" data-kind="paper">
+  <article data-tags="vision generative" data-kind="paper">
 <div class="project-thumb"><button class="project-preview-button" type="button" data-preview-src="/images/project-previews/newsfig-4DGS-Fixer.png" aria-label="Open 4DGS-Fixer figure"><img src="/images/project-previews/newsfig-4DGS-Fixer.png" alt="4DGS-Fixer framework overview" /></button></div>
 <div class="project-body">
       <h3>4DGS-Fixer: Generative Sparse-View 4D Gaussian Splatting with Iterative Refinement Guided by Video Diffusion Priors</h3>
@@ -355,7 +342,7 @@ redirect_from:
       <p class="project-links"><span class="tldr-chip" tabindex="0" data-tldr="Uses video diffusion to refine novel views and improve 4D Gaussian reconstructions from sparse camera inputs.">TLDR</span><a href="https://gtk-lab-sw.github.io/4DGS-Fixer/">Project</a><a href="https://dl.acm.org/doi/10.1145/3829339.3847859">Paper</a><a href="https://arxiv.org/abs/2609.21176">arXiv</a><a href="https://github.com/GTK-LAB-SW/4DGS-Fixer">Code</a><button class="bibtex-chip" type="button" data-bibtex-key="huang20264dgsfixer">BibTeX</button></p>
     </div>
 </article>
-  <article data-tags="understanding" data-kind="paper">
+  <article data-tags="vision" data-kind="paper">
 <div class="project-thumb"><button class="project-preview-button" type="button" data-preview-src="/images/project-previews/2026_SeconGS_overview.jpg" aria-label="Open SeconGS preview image"><img src="/images/project-previews/2026_SeconGS_overview.jpg" alt="Preview image for Semantic Consistent Language Gaussian Splatting for Point-Level Open-vocabulary Querying" /></button></div>
 <div class="project-body">
       <h3>Semantic Consistent Language Gaussian Splatting for Point-Level Open-vocabulary Querying</h3>
@@ -364,7 +351,7 @@ redirect_from:
       <p class="project-links"><span class="tldr-chip" tabindex="0" data-tldr="Enables text queries at individual 3D points by transferring language features from tracked 2D masks to a Gaussian scene representation.">TLDR</span><a href="https://evelinyin.github.io/seconGS/">Project</a><a href="https://arxiv.org/pdf/2503.21767">arXiv</a><button class="bibtex-chip" type="button" data-bibtex-key="yin2026semantic">BibTeX</button></p>
     </div>
 </article>
-  <article data-tags="rendering reconstruction" data-kind="paper">
+  <article data-tags="vision generative" data-kind="paper">
 <div class="project-thumb"><img src="/images/project-previews/2026_FluSplat.jpg" alt="Preview image for FluSplat: Sparse-View 3D Editing without Test-Time Optimization" /></div>
 <div class="project-body">
       <h3>FluSplat: Sparse-View 3D Editing without Test-Time Optimization</h3>
@@ -373,7 +360,7 @@ redirect_from:
       <p class="project-links"><span class="tldr-chip" tabindex="0" data-tldr="Edits 3D scenes from sparse views in a single forward pass, without optimizing each scene at test time.">TLDR</span><a href="https://arxiv.org/pdf/2604.20038">arXiv</a><button class="bibtex-chip" type="button" data-bibtex-key="huang2026flusplat">BibTeX</button></p>
     </div>
 </article>
-  <article data-tags="understanding" data-kind="paper">
+  <article data-tags="vision" data-kind="paper">
 <div class="project-thumb"><img src="/images/project-previews/2026_FAST3DIS.jpg" alt="Preview image for FAST3DIS: Feed-forward Anchored Scene Transformer for 3D Instance Segmentation" /></div>
 <div class="project-body">
       <h3>FAST3DIS: Feed-forward Anchored Scene Transformer for 3D Instance Segmentation</h3>
@@ -382,7 +369,7 @@ redirect_from:
       <p class="project-links"><span class="tldr-chip" tabindex="0" data-tldr="Predicts 3D object instances directly with an anchored scene transformer, without a separate clustering step.">TLDR</span><a href="https://arxiv.org/pdf/2603.25993">arXiv</a><button class="bibtex-chip" type="button" data-bibtex-key="li2026fast3dis">BibTeX</button></p>
     </div>
 </article>
-  <article data-tags="understanding reconstruction embodied" data-kind="paper">
+  <article data-tags="vision embodied" data-kind="paper">
 <div class="project-thumb"><img src="/images/project-previews/2025_Understanding_while_Exploring.jpg" alt="Preview image for Understanding while Exploring: Semantics-driven Active Mapping" /></div>
 <div class="project-body">
       <h3>Understanding while Exploring: Semantics-driven Active Mapping</h3>
@@ -392,7 +379,7 @@ redirect_from:
     </div>
 </article>
 
-  <article data-tags="reconstruction understanding" data-kind="paper">
+  <article data-tags="vision" data-kind="paper">
 <div class="project-thumb"><img src="/images/project-previews/2025_PlanarNeRF.jpg" alt="Preview image for PlanarNeRF: Online Learning of Planar Primitives with Neural Radiance Fields" /></div>
 <div class="project-body">
       <h3>PlanarNeRF: Online Learning of Planar Primitives with Neural Radiance Fields</h3>
@@ -401,7 +388,7 @@ redirect_from:
       <p class="project-links"><span class="tldr-chip" tabindex="0" data-tldr="Identifies 3D planes online in a neural radiance field, using observations from earlier frames to maintain consistent plane estimates.">TLDR</span><a href="https://ieeexplore.ieee.org/document/11128604">Paper</a><a href="https://arxiv.org/pdf/2401.00871">arXiv</a><button class="bibtex-chip" type="button" data-bibtex-key="chen2025planarnerf">BibTeX</button></p>
     </div>
 </article>
-  <article data-tags="reconstruction" data-kind="paper">
+  <article data-tags="vision" data-kind="paper">
 <div class="project-thumb"><img src="/images/project-previews/2025_Dynamic_Voxel_Grid_Optimization.jpg" alt="Preview image for Dynamic Voxel Grid Optimization for High-Fidelity RGB-D Supervised Surface Reconstruction" /></div>
 <div class="project-body">
       <h3>Dynamic Voxel Grid Optimization for High-Fidelity RGB-D Supervised Surface Reconstruction</h3>
@@ -410,7 +397,7 @@ redirect_from:
       <p class="project-links"><span class="tldr-chip" tabindex="0" data-tldr="Reconstructs surfaces from RGB-D data using finer voxel grids in geometrically complex regions.">TLDR</span><a href="https://arxiv.org/pdf/2304.06178">arXiv</a><button class="bibtex-chip" type="button" data-bibtex-key="xu2023dynamic">BibTeX</button></p>
     </div>
 </article>
-  <article data-tags="embodied reconstruction" data-kind="paper">
+  <article data-tags="vision embodied" data-kind="paper">
 <div class="project-thumb"><img src="/images/project-previews/2025_ActiveGAMER.jpg" alt="Preview image for ActiveGAMER: Active GAussian Mapping through Efficient Rendering" /></div>
 <div class="project-body">
       <h3>ActiveGAMER: Active GAussian Mapping through Efficient Rendering</h3>
@@ -419,7 +406,7 @@ redirect_from:
       <p class="project-links"><span class="tldr-chip" tabindex="0" data-tldr="Selects the next camera viewpoint by rendering a 3D Gaussian map and estimating how much new information each view would provide.">TLDR</span><a href="https://oppo-us-research.github.io/ActiveGAMER-website/">Project</a><a href="https://openaccess.thecvf.com/content/CVPR2025/papers/Chen_ActiveGAMER_Active_GAussian_Mapping_through_Efficient_Rendering_CVPR_2025_paper.pdf">Paper</a><a href="https://arxiv.org/pdf/2501.06897">arXiv</a><a href="https://github.com/oppo-us-research/ActiveGAMER">Code</a><a href="https://www.youtube.com/watch?v=2sfVMuZq92Y">Video</a><button class="poster-chip" type="button" data-preview-src="https://raw.githubusercontent.com/oppo-us-research/ActiveGAMER-website/refs/heads/main/static/images/cvpr25_poster_activegamer.png">Poster</button><button class="bibtex-chip" type="button" data-bibtex-key="chen2025activegamer">BibTeX</button></p>
     </div>
 </article>
-  <article data-tags="embodied reconstruction" data-kind="paper">
+  <article data-tags="vision embodied" data-kind="paper">
 <div class="project-thumb"><img src="/images/project-previews/2024_NARUTO.jpg" alt="Preview image for NARUTO: Neural Active Reconstruction from Uncertain Target Observations" /></div>
 <div class="project-body">
       <h3>NARUTO: Neural Active Reconstruction from Uncertain Target Observations</h3>
@@ -428,7 +415,7 @@ redirect_from:
       <p class="project-links"><span class="tldr-chip" tabindex="0" data-tldr="Directs exploration toward uncertain regions of a neural reconstruction to recover missing surfaces in an unknown scene.">TLDR</span><a href="https://oppo-us-research.github.io/NARUTO-website/">Project</a><a href="https://openaccess.thecvf.com/content/CVPR2024/papers/Feng_NARUTO_Neural_Active_Reconstruction_from_Uncertain_Target_Observations_CVPR_2024_paper.pdf">Paper</a><a href="https://arxiv.org/pdf/2402.18771">arXiv</a><a href="https://github.com/oppo-us-research/NARUTO">Code</a><a href="https://www.youtube.com/watch?v=SsWdB-_5XM0">Video</a><button class="poster-chip" type="button" data-preview-src="https://raw.githubusercontent.com/oppo-us-research/NARUTO-website/refs/heads/main/static/images/cvpr24_poster_naruto.png">Poster</button><button class="bibtex-chip" type="button" data-bibtex-key="feng2024naruto">BibTeX</button></p>
     </div>
 </article>
-  <article data-tags="reconstruction" data-kind="paper">
+  <article data-tags="vision" data-kind="paper">
 <div class="project-thumb"><img src="/images/project-previews/2023_SC_DepthV3.jpg" alt="Preview image for SC-DepthV3: Robust Self-supervised Monocular Depth Estimation for Dynamic Scenes" /></div>
 <div class="project-body">
       <h3>SC-DepthV3: Robust Self-supervised Monocular Depth Estimation for Dynamic Scenes</h3>
@@ -446,7 +433,7 @@ redirect_from:
       <p class="project-links"><span class="tldr-chip" tabindex="0" data-tldr="Finds that the images most memorable to recognition models vary across models and differ from those most memorable to people.">TLDR</span><a href="https://arxiv.org/pdf/2211.07625">arXiv</a><button class="bibtex-chip" type="button" data-bibtex-key="han2022what">BibTeX</button></p>
     </div>
 </article>
-  <article data-tags="embodied understanding" data-kind="paper">
+  <article data-tags="embodied" data-kind="paper">
 <div class="project-thumb"><img src="/images/project-previews/2022_Topological_Maps_for_Visual_Navigation.jpg" alt="Preview image for Predicting Topological Maps for Visual Navigation in Unexplored Environments" /></div>
 <div class="project-body">
       <h3>Predicting Topological Maps for Visual Navigation in Unexplored Environments</h3>
@@ -455,7 +442,7 @@ redirect_from:
       <p class="project-links"><span class="tldr-chip" tabindex="0" data-tldr="Predicts how unexplored regions are connected from partial observations to guide visual navigation.">TLDR</span><a href="https://arxiv.org/pdf/2211.12649">arXiv</a><button class="bibtex-chip" type="button" data-bibtex-key="zhan2022predicting">BibTeX</button></p>
     </div>
 </article>
-  <article data-tags="embodied reconstruction" data-kind="paper">
+  <article data-tags="vision embodied" data-kind="paper">
 <div class="project-thumb"><img src="/images/project-previews/2022_ActiveRMAP.jpg" alt="Preview image for ActiveRMAP: Radiance Field for Active Mapping And Planning" /></div>
 <div class="project-body">
       <h3>ActiveRMAP: Radiance Field for Active Mapping And Planning</h3>
@@ -464,7 +451,7 @@ redirect_from:
       <p class="project-links"><span class="tldr-chip" tabindex="0" data-tldr="Uses a neural radiance field both to reconstruct a scene and to plan where the camera should move next.">TLDR</span><a href="https://arxiv.org/pdf/2211.12656">arXiv</a><button class="bibtex-chip" type="button" data-bibtex-key="zhan2022activermap">BibTeX</button></p>
     </div>
 </article>
-  <article data-tags="reconstruction" data-kind="paper">
+  <article data-tags="vision" data-kind="paper">
 <div class="project-thumb"><img src="/images/project-previews/2021_Scale_Consistent_Depth_Learning.jpg" alt="Preview image for Unsupervised Scale-consistent Depth Learning from Video" /></div>
 <div class="project-body">
       <h3>Unsupervised Scale-consistent Depth Learning from Video</h3>
@@ -473,7 +460,7 @@ redirect_from:
       <p class="project-links"><span class="tldr-chip" tabindex="0" data-tldr="Learns monocular depth from unlabeled video by enforcing geometric consistency across frames and masking moving objects.">TLDR</span><a href="https://link.springer.com/article/10.1007/s11263-021-01484-6">Paper</a><a href="https://arxiv.org/pdf/2105.11610">arXiv</a><button class="bibtex-chip" type="button" data-bibtex-key="bian2021unsupervised">BibTeX</button></p>
     </div>
 </article>
-  <article data-tags="rendering" data-kind="paper">
+  <article data-tags="vision" data-kind="paper">
 <div class="project-thumb"><img src="/images/project-previews/2021_NVSS_preview.png" alt="Preview image for NVSS: High-quality Novel View Selfie Synthesis" /></div>
 <div class="project-body">
       <h3>NVSS: High-quality Novel View Selfie Synthesis</h3>
@@ -482,7 +469,7 @@ redirect_from:
       <p class="project-links"><span class="tldr-chip" tabindex="0" data-tldr="Synthesizes new viewpoints of a person from selfie imagery, allowing the portrait to be viewed from a different angle.">TLDR</span><a href="https://ieeexplore.ieee.org/document/9665938">Paper</a><a href="/files/NVSS_3DV_2021.pdf">Paper (local)</a><button class="bibtex-chip" type="button" data-bibtex-key="bian2021nvss">BibTeX</button></p>
     </div>
 </article>
-  <article data-tags="reconstruction" data-kind="paper">
+  <article data-tags="vision" data-kind="paper">
 <div class="project-thumb"><img src="/images/project-previews/2021_DF_VO_Extended_Report.jpg" alt="Preview image for DF-VO: What Should Be Learnt for Visual Odometry?" /></div>
 <div class="project-body">
       <h3>DF-VO: What Should Be Learnt for Visual Odometry?</h3>
@@ -491,7 +478,7 @@ redirect_from:
       <p class="project-links"><span class="tldr-chip" tabindex="0" data-tldr="Combines learned depth and optical flow with multi-view geometry to estimate camera motion and reduce scale drift in monocular video.">TLDR</span><a href="https://arxiv.org/pdf/2103.00933">arXiv</a><a href="https://github.com/Huangying-Zhan/DF-VO">Code</a><a href="https://www.youtube.com/watch?v=Nl8mFU4SJKY">Video</a><button class="bibtex-chip" type="button" data-bibtex-key="zhan2021dfvo">BibTeX</button></p>
     </div>
 </article>
-  <article data-tags="reconstruction" data-kind="paper">
+  <article data-tags="vision" data-kind="paper">
 <div class="project-thumb"><img src="/images/project-previews/2021_Auto_Rectify_Network.jpg" alt="Preview image for Auto-Rectify Network for Unsupervised Indoor Depth Estimation" /></div>
 <div class="project-body">
       <h3>Auto-Rectify Network for Unsupervised Indoor Depth Estimation</h3>
@@ -500,7 +487,7 @@ redirect_from:
       <p class="project-links"><span class="tldr-chip" tabindex="0" data-tldr="Compensates for handheld camera rotation during training to improve self-supervised depth estimation in indoor scenes.">TLDR</span><a href="https://ieeexplore.ieee.org/document/9655489">Paper</a><a href="https://arxiv.org/pdf/2006.02708">arXiv</a><a href="https://github.com/JiawangBian/sc_depth_pl">Code</a><button class="bibtex-chip" type="button" data-bibtex-key="bian2022auto">BibTeX</button></p>
     </div>
 </article>
-  <article data-tags="reconstruction" data-kind="paper">
+  <article data-tags="vision" data-kind="paper">
 <div class="project-thumb"><img src="/images/project-previews/2020_Visual_Odometry_Revisited.jpg" alt="Preview image for Visual Odometry Revisited: What Should Be Learnt?" /></div>
 <div class="project-body">
       <h3>Visual Odometry Revisited: What Should Be Learnt?</h3>
@@ -509,7 +496,7 @@ redirect_from:
       <p class="project-links"><span class="tldr-chip" tabindex="0" data-tldr="Learns depth and optical flow but estimates camera pose geometrically, rather than learning the entire visual odometry pipeline end to end.">TLDR</span><a href="https://ieeexplore.ieee.org/document/9197374">Paper</a><a href="https://arxiv.org/pdf/1909.09803">arXiv</a><a href="https://github.com/Huangying-Zhan/DF-VO">Code</a><a href="https://www.youtube.com/watch?v=Nl8mFU4SJKY">Video</a><button class="bibtex-chip" type="button" data-bibtex-key="zhan2020visual">BibTeX</button></p>
     </div>
 </article>
-  <article data-tags="reconstruction" data-kind="paper">
+  <article data-tags="vision" data-kind="paper">
 <div class="project-thumb"><img src="/images/project-previews/2019_Scale_Consistent_Depth_Ego_Motion.jpg" alt="Preview image for Unsupervised Scale-consistent Depth and Ego-motion Learning from Monocular Video" /></div>
 <div class="project-body">
       <h3>Unsupervised Scale-consistent Depth and Ego-motion Learning from Monocular Video</h3>
@@ -518,7 +505,7 @@ redirect_from:
       <p class="project-links"><span class="tldr-chip" tabindex="0" data-tldr="Jointly learns depth and camera motion from monocular video while keeping scale consistent across frames.">TLDR</span><a href="https://papers.neurips.cc/paper_files/paper/2019/hash/6364d3f0f495b6ab9dcf8d3b5c6e0b01-Abstract.html">Paper</a><a href="https://arxiv.org/pdf/1908.10553">arXiv</a><button class="bibtex-chip" type="button" data-bibtex-key="bian2019unsupervised">BibTeX</button></p>
     </div>
 </article>
-  <article data-tags="reconstruction" data-kind="paper">
+  <article data-tags="vision" data-kind="paper">
 <div class="project-thumb"><img src="/images/project-previews/2019_Self_Supervised_Depth_Surface_Normal.jpg" alt="Preview image for Self-supervised Depth and Surface Normal Learning" /></div>
 <div class="project-body">
       <h3>Self-supervised Depth and Surface Normal Learning</h3>
@@ -527,7 +514,7 @@ redirect_from:
       <p class="project-links"><span class="tldr-chip" tabindex="0" data-tldr="Learns depth and surface normals together by requiring their predictions to describe the same local surface geometry.">TLDR</span><a href="https://ieeexplore.ieee.org/abstract/document/8793984">Paper</a><a href="https://arxiv.org/pdf/1903.00112">arXiv</a><a href="https://www.youtube.com/watch?v=ZD-ZRsw7hdM">Video</a><button class="bibtex-chip" type="button" data-bibtex-key="zhan2019self">BibTeX</button></p>
     </div>
 </article>
-  <article data-tags="reconstruction" data-kind="paper">
+  <article data-tags="vision" data-kind="paper">
 <div class="project-thumb"><img src="/images/project-previews/2019_Camera_Relocalization_Multi_View_Constraints.jpg" alt="Preview image for Camera Relocalization by Exploiting Multi-View Constraints for Scene Coordinates Regression" /></div>
 <div class="project-body">
       <h3>Camera Relocalization by Exploiting Multi-View Constraints for Scene Coordinates Regression</h3>
@@ -536,7 +523,7 @@ redirect_from:
       <p class="project-links"><span class="tldr-chip" tabindex="0" data-tldr="Relocalizes a camera by learning scene coordinates that remain consistent across views in both image and feature space.">TLDR</span><a href="https://openaccess.thecvf.com/content_ICCVW_2019/html/DL4VSLAM/Cai_Camera_Relocalization_by_Exploiting_Multi-View_Constraints_for_Scene_Coordinates_Regression_ICCVW_2019_paper.html">Paper</a><button class="bibtex-chip" type="button" data-bibtex-key="cai2019camera">BibTeX</button></p>
     </div>
 </article>
-  <article data-tags="reconstruction" data-kind="paper">
+  <article data-tags="vision" data-kind="paper">
 <div class="project-thumb"><img src="/images/project-previews/2018_Unsupervised_Depth_VO_Feature_Reconstruction_preview.png" alt="Preview image for Unsupervised Learning of Monocular Depth Estimation and Visual Odometry with Deep Feature Reconstruction" /></div>
 <div class="project-body">
       <h3>Unsupervised Learning of Monocular Depth Estimation and Visual Odometry with Deep Feature Reconstruction</h3>
@@ -545,7 +532,7 @@ redirect_from:
       <p class="project-links"><span class="tldr-chip" tabindex="0" data-tldr="Uses stereo video and deep feature reconstruction during training to learn monocular depth and visual odometry.">TLDR</span><a href="https://openaccess.thecvf.com/content_cvpr_2018/html/Zhan_Unsupervised_Learning_of_CVPR_2018_paper.html">Paper</a><a href="https://github.com/Huangying-Zhan/Depth-VO-Feat">Code</a><button class="poster-chip" type="button" data-preview-src="/images/project-previews/2018_Unsupervised_Depth_VO_Feature_Reconstruction_poster.png">Poster</button><button class="bibtex-chip" type="button" data-bibtex-key="zhan2018unsupervised">BibTeX</button></p>
     </div>
 </article>
-  <article data-tags="reconstruction" data-kind="paper">
+  <article data-tags="vision" data-kind="paper">
 <div class="project-thumb"><img src="/images/project-previews/2018_Efficient_Dense_Point_Cloud_Object_Reconstruction.jpg" alt="Preview image for Efficient Dense Point Cloud Object Reconstruction using Deformation Vector Fields" /></div>
 <div class="project-body">
       <h3>Efficient Dense Point Cloud Object Reconstruction using Deformation Vector Fields</h3>
@@ -554,7 +541,7 @@ redirect_from:
       <p class="project-links"><span class="tldr-chip" tabindex="0" data-tldr="Reconstructs a dense 3D point cloud from a single object image using learned deformation fields.">TLDR</span><a href="https://openaccess.thecvf.com/content_ECCV_2018/html/Kejie_Li_Efficient_Dense_Point_ECCV_2018_paper.html">Paper</a><button class="bibtex-chip" type="button" data-bibtex-key="li2018efficient">BibTeX</button></p>
     </div>
 </article>
-  <article data-tags="reconstruction" data-kind="paper">
+  <article data-tags="embodied" data-kind="paper">
 <div class="project-thumb"><img src="/images/project-previews/2017_Deep_Scan_Matching_Loop_Closure.jpg" alt="Preview image for Deep Learning for 2D Scan Matching and Loop Closure Detection" /></div>
 <div class="project-body">
       <h3>Deep Learning for 2D Scan Matching and Loop Closure Detection</h3>
@@ -663,7 +650,7 @@ redirect_from:
     function restoreProjectFilters() {
       var saved = history.state && history.state.projectFilters;
       if (saved && paperOnly) {
-        activeTheme = saved.theme;
+        activeTheme = themeCards.some(function (c) { return c.dataset.theme === saved.theme; }) ? saved.theme : "";
         paperOnly.checked = saved.paperOnly;
       }
       applyProjectFilters();

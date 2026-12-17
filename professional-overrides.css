@@ -829,3 +829,15 @@ body:has(.profile-intro) .masthead__menu-item:first-child a { margin-inline-star
   .profile-identity h1 { font-size: 1.6rem; }
   .profile-identity small { display: block; margin-top: .2rem; }
 }
+
+.theme-grid[data-theme-grid] {grid-template-columns:repeat(3,minmax(0,1fr))}
+.theme-grid--compact article:last-child:hover p {left:auto;right:0}
+.theme-grid--compact article h3 {margin:0}
+.theme-grid--compact article {display:grid;align-content:center}
+@media(max-width:760px){
+.theme-grid[data-theme-grid]:not(.theme-grid--compact){grid-template-columns:1fr}
+.theme-grid[data-theme-grid].theme-grid--compact{gap:6px}
+.theme-grid--compact article{padding:8px 3px;text-align:center}
+.theme-grid--compact article h3{font-size:clamp(12px,3.3vw,14px);text-wrap:balance}
+.theme-grid--compact article:hover p {display:none}
+}
