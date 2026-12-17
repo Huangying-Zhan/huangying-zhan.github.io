@@ -60,7 +60,7 @@
     var now = new Date();
     var month = now.getFullYear() * 12 + now.getMonth();
     var recent = Array.from(newsItems).filter(function (item) {
-      var stamp = item.querySelector(".news-date").textContent.match(/\[(\d{4})\.(\d{2})\]/);
+      var stamp = item.querySelector(".news-date").dateTime.match(/^(\d{4})-(\d{2})$/);
       if (!stamp) return false;
       var age = month - (Number(stamp[1]) * 12 + Number(stamp[2]) - 1);
       return age >= 0 && age < 6;
